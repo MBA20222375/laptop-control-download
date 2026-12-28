@@ -6,9 +6,9 @@
 
 ## التحميل
 
-نزّل أحدث نسخة من صفحة [Releases](../../releases/latest):
+نزّل أحدث نسخة من صفحة [Releases](https://github.com/MBA20222375/laptop-control-download/releases/latest):
 
-**LaptopControl-Setup.exe**
+**رابط مباشر:** [LaptopControl-Setup.exe](https://github.com/MBA20222375/laptop-control-download/releases/latest/download/LaptopControl-Setup.exe)
 
 ## التنصيب في ٥ خطوات
 
